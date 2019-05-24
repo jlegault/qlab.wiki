@@ -15,6 +15,7 @@ These edits are listed in the general order in which they should be done; the pr
 Qoala-T control> Skullstrip > Reconstruction > Control Point Edits > Reconstruction > White Matter Edits > Reconstruction
 
 * [[Qoala-T Quality Control]]
+* [[Manual Inspection of Data]]
 * [[Skullstripping]]
 * [[Control Point Edits]]
 * [[White Matter Edits]]
