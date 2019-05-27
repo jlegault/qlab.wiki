@@ -12,10 +12,9 @@ python /Users/qigroup/Documents/projects/blast/scripts/edit_freesurfer_surface.p
 7.	Enter the subject ID.
 
 These edits are listed in the general order in which they should be done; the process usually goes like this:  
-Qoala-T control > Manual Inspection > Skullstrip > Reconstruction > Control Point Edits > Reconstruction > White Matter Edits > Reconstruction
+Qoala-T control > Skullstrip > Reconstruction > Control Point Edits > Reconstruction > White Matter Edits > Reconstruction
 
 * [[Qoala-T Quality Control]]
-* [[Manual Inspection of Data]]
 * [[Skullstripping]]
 * [[Control Point Edits]]
 * [[White Matter Edits]]
