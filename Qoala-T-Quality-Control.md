@@ -70,3 +70,6 @@ Go to the online [Qoala-T app](https://qoala-t.shinyapps.io/qoala-t_app/) and in
 
 Then look at the graphical output, save this image, and download the .csv file.
 
+**Next Step:** [[Manual Inspection of Data]]
+**Previous Step:** [[Freesurfer Overview]]
+
